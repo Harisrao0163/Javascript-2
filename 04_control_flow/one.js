@@ -1,4 +1,4 @@
-const temperature = 60
+const hello = 60
 
 // if (temperature < 50){
 //       console.log("true");
